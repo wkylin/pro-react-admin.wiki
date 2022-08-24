@@ -1,1 +1,1 @@
-promotion-web
+pro-react-admin

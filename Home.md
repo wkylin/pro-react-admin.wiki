@@ -1,1 +1,1 @@
-Welcome to the promotion-web wiki!
+Welcome to the pro-react-admin wiki!
